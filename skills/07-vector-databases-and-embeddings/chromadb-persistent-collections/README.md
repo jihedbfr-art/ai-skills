@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Running ChromaDB with storage that survives a restart, choosing the distance metric deliberately, and knowing the point where an embedded store stops being the right answer.
+Running ChromaDB with storage that survives a restart, choosing the distance metric deliberately, and knowing the point where an embedded store stops being the right answer. Use when setting up ChromaDB beyond a notebook.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Running ChromaDB with storage that survives a restart, choosing the distance met
 ---
 
 ## Description
-Running ChromaDB with storage that survives a restart, choosing the distance metric deliberately, and knowing the point where an embedded store stops being the right answer.
+Running ChromaDB with storage that survives a restart, choosing the distance metric deliberately, and knowing the point where an embedded store stops being the right answer. Use when setting up ChromaDB beyond a notebook.
 
 ## Domain & Metadata
 - **Domain:** `07-vector-databases-and-embeddings`

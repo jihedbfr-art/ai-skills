@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Production conventions for AI coding assistants ensuring human commit style, clean Git history, zero AI traces, and safe repository autonomy.
+Production conventions for AI coding assistants ensuring human commit style, clean Git history, zero AI traces, and safe repository autonomy. Use before an agent commits or pushes code.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Production conventions for AI coding assistants ensuring human commit style, cle
 ---
 
 ## Description
-Production conventions for AI coding assistants ensuring human commit style, clean Git history, zero AI traces, and safe repository autonomy.
+Production conventions for AI coding assistants ensuring human commit style, clean Git history, zero AI traces, and safe repository autonomy. Use before an agent commits or pushes code.
 
 ## Domain & Metadata
 - **Domain:** `10-coding-agents-and-workflow`

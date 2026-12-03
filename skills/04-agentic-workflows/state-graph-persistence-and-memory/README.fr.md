@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pattern architectural pour la persistance des graphes d'état multi-agents via checkpoints, permettant le débogage temporel et les validations humaines (human-in-the-loop).
+Pattern architectural pour la persistance des graphes d'état multi-agents via checkpoints, permettant le débogage temporel et les validations humaines (human-in-the-loop). À utiliser quand l'exécution d'un agent doit s'interrompre puis reprendre.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pattern architectural pour la persistance des graphes d'état multi-agents via c
 ---
 
 ## Description
-Pattern architectural pour la persistance des graphes d'état multi-agents via checkpoints, permettant le débogage temporel et les validations humaines (human-in-the-loop).
+Pattern architectural pour la persistance des graphes d'état multi-agents via checkpoints, permettant le débogage temporel et les validations humaines (human-in-the-loop). À utiliser quand l'exécution d'un agent doit s'interrompre puis reprendre.
 
 ## Domaine & Metadata
 - **Domaine :** `04-agentic-workflows`

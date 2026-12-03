@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Ajouter une seconde passe de cross-encoder après la recherche vectorielle/hybride pour re-noter les candidats conjointement avec la requête, corrigeant le biais recall-sur-precision de la recherche par embeddings.
+Ajouter une seconde passe de cross-encoder après la recherche vectorielle/hybride pour re-noter les candidats conjointement avec la requête, corrigeant le biais recall-sur-precision de la recherche par embeddings. À utiliser quand la recherche trouve le passage mais le classe trop bas.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Ajouter une seconde passe de cross-encoder après la recherche vectorielle/hybri
 ---
 
 ## Description
-Ajouter une seconde passe de cross-encoder après la recherche vectorielle/hybride pour re-noter les candidats conjointement avec la requête, corrigeant le biais recall-sur-precision de la recherche par embeddings.
+Ajouter une seconde passe de cross-encoder après la recherche vectorielle/hybride pour re-noter les candidats conjointement avec la requête, corrigeant le biais recall-sur-precision de la recherche par embeddings. À utiliser quand la recherche trouve le passage mais le classe trop bas.
 
 ## Domaine & Metadata
 - **Domaine :** `03-rag-architectures`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Advanced RAG strategies using semantic document chunking and exact-match metadata filtering to improve retrieval precision.
+Advanced RAG strategies using semantic document chunking and exact-match metadata filtering to improve retrieval precision. Use when RAG returns off-topic or badly cut passages.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Advanced RAG strategies using semantic document chunking and exact-match metadat
 ---
 
 ## Description
-Advanced RAG strategies using semantic document chunking and exact-match metadata filtering to improve retrieval precision.
+Advanced RAG strategies using semantic document chunking and exact-match metadata filtering to improve retrieval precision. Use when RAG returns off-topic or badly cut passages.
 
 ## Domain & Metadata
 - **Domain:** `03-rag-architectures`

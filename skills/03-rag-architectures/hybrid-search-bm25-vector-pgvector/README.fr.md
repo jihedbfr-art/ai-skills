@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pattern de recherche hybride combinant recherche par mots-clés (BM25/TSVector) et recherche vectorielle dense, avec scoring RRF dans PostgreSQL/PGVector.
+Pattern de recherche hybride combinant recherche par mots-clés (BM25/TSVector) et recherche vectorielle dense, avec scoring RRF dans PostgreSQL/PGVector. À utiliser quand la recherche vectorielle rate des termes exacts ou des identifiants.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pattern de recherche hybride combinant recherche par mots-clés (BM25/TSVector) 
 ---
 
 ## Description
-Pattern de recherche hybride combinant recherche par mots-clés (BM25/TSVector) et recherche vectorielle dense, avec scoring RRF dans PostgreSQL/PGVector.
+Pattern de recherche hybride combinant recherche par mots-clés (BM25/TSVector) et recherche vectorielle dense, avec scoring RRF dans PostgreSQL/PGVector. À utiliser quand la recherche vectorielle rate des termes exacts ou des identifiants.
 
 ## Domaine & Metadata
 - **Domaine :** `03-rag-architectures`

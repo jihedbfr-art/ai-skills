@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Protocol specifications and implementation patterns for Model Context Protocol (MCP) servers using stdio transport and JSON-Schema tools.
+Protocol specifications and implementation patterns for Model Context Protocol (MCP) servers using stdio transport and JSON-Schema tools. Use when building a local MCP server.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Protocol specifications and implementation patterns for Model Context Protocol (
 ---
 
 ## Description
-Protocol specifications and implementation patterns for Model Context Protocol (MCP) servers using stdio transport and JSON-Schema tools.
+Protocol specifications and implementation patterns for Model Context Protocol (MCP) servers using stdio transport and JSON-Schema tools. Use when building a local MCP server.
 
 ## Domain & Metadata
 - **Domain:** `05-mcp-protocol-and-tools`

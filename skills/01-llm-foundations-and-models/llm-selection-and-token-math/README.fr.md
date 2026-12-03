@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Directives architecturales pour le choix du fournisseur LLM, la gestion de la dégradation de la fenêtre de contexte, le calcul des tokens et les arbitrages de coût.
+Directives architecturales pour le choix du fournisseur LLM, la gestion de la dégradation de la fenêtre de contexte, le calcul des tokens et les arbitrages de coût. À utiliser pour choisir un modèle ou estimer un coût en tokens.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Directives architecturales pour le choix du fournisseur LLM, la gestion de la d�
 ---
 
 ## Description
-Directives architecturales pour le choix du fournisseur LLM, la gestion de la dégradation de la fenêtre de contexte, le calcul des tokens et les arbitrages de coût.
+Directives architecturales pour le choix du fournisseur LLM, la gestion de la dégradation de la fenêtre de contexte, le calcul des tokens et les arbitrages de coût. À utiliser pour choisir un modèle ou estimer un coût en tokens.
 
 ## Domaine & Metadata
 - **Domaine :** `01-llm-foundations-and-models`

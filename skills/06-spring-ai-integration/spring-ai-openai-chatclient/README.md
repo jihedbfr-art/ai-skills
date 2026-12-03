@@ -3,7 +3,7 @@
 
 <div align="center">
 
-The Spring AI ChatClient fluent API against OpenAI, and BeanOutputConverter for turning a model response into a typed Java object instead of a string parsed by hand.
+The Spring AI ChatClient fluent API against OpenAI, and BeanOutputConverter for turning a model response into a typed Java object instead of a string parsed by hand. Use when calling OpenAI from Spring Boot.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ The Spring AI ChatClient fluent API against OpenAI, and BeanOutputConverter for 
 ---
 
 ## Description
-The Spring AI ChatClient fluent API against OpenAI, and BeanOutputConverter for turning a model response into a typed Java object instead of a string parsed by hand.
+The Spring AI ChatClient fluent API against OpenAI, and BeanOutputConverter for turning a model response into a typed Java object instead of a string parsed by hand. Use when calling OpenAI from Spring Boot.
 
 ## Domain & Metadata
 - **Domain:** `06-spring-ai-integration`

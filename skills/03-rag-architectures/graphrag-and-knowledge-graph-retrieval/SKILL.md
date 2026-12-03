@@ -3,8 +3,8 @@ format: "v2"
 name: "graphrag-and-knowledge-graph-retrieval"
 title: "GraphRAG And Knowledge Graph Retrieval"
 title_fr: "GraphRAG et Récupération par Graphe de Connaissances"
-description: "Extracting an entity-relationship graph from a corpus at index time and querying it alongside vector search to answer multi-hop questions vector retrieval alone cannot resolve."
-description_fr: "Extraire un graphe entités-relations d'un corpus à l'indexation puis l'interroger en complément de la recherche vectorielle pour répondre à des questions multi-sauts que la recherche vectorielle seule ne résout pas."
+description: "Extracting an entity-relationship graph from a corpus at index time and querying it alongside vector search to answer multi-hop questions vector retrieval alone cannot resolve. Use when answers must join facts across documents."
+description_fr: "Extraire un graphe entités-relations d'un corpus à l'indexation puis l'interroger en complément de la recherche vectorielle pour répondre à des questions multi-sauts que la recherche vectorielle seule ne résout pas. À utiliser quand la réponse relie des faits de plusieurs documents."
 domain: "03-rag-architectures"
 tags: [rag, retrieval, knowledge-graph, engineering]
 maturity: "experimental"
@@ -73,7 +73,7 @@ The graph traversal supplies precise relationship facts ("Service X depends on M
 
 - **Indexing cost**: entity extraction is an LLM call per document (or per chunk for finer granularity) — for a 10,000-document corpus this is a materially larger one-time indexing bill than embedding alone. Budget for it explicitly; do not add GraphRAG to a corpus you re-index frequently without amortizing this cost.
 - **Maintenance complexity**: the graph needs incremental updates as documents change (stale entities/relationships are worse than no graph at all — they produce confidently wrong multi-hop answers). Treat graph staleness as a first-class monitored metric, same as vector index freshness.
-- **When to use it**: only when the failure mode is specifically "answer requires combining facts scattered across documents" — verified via a [golden-dataset regression set](../../09-evaluations-and-observability/golden-dataset-regression-testing/SKILL.md) of multi-hop questions that a vector-only baseline demonstrably fails. Do not adopt GraphRAG on the assumption it improves generic retrieval quality; it targets a specific failure class.
+- **When to use it**: only when the failure mode is specifically "answer requires combining facts scattered across documents" — verified via a [golden-dataset regression set](https://github.com/jihedbfr-art/ai-skills/blob/main/skills/09-evaluations-and-observability/golden-dataset-regression-testing/SKILL.md) of multi-hop questions that a vector-only baseline demonstrably fails. Do not adopt GraphRAG on the assumption it improves generic retrieval quality; it targets a specific failure class.
 
 ## Inputs
 - Corpus with extractable entities and relationships.

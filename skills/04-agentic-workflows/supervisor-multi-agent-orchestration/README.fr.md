@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pattern de conception multi-agents utilisant un agent superviseur centralisé pour router les tâches, évaluer les sorties des agents travailleurs et gérer l'état global.
+Pattern de conception multi-agents utilisant un agent superviseur centralisé pour router les tâches, évaluer les sorties des agents travailleurs et gérer l'état global. À utiliser quand plusieurs agents ont besoin d'un coordinateur.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pattern de conception multi-agents utilisant un agent superviseur centralisé po
 ---
 
 ## Description
-Pattern de conception multi-agents utilisant un agent superviseur centralisé pour router les tâches, évaluer les sorties des agents travailleurs et gérer l'état global.
+Pattern de conception multi-agents utilisant un agent superviseur centralisé pour router les tâches, évaluer les sorties des agents travailleurs et gérer l'état global. À utiliser quand plusieurs agents ont besoin d'un coordinateur.
 
 ## Domaine & Metadata
 - **Domaine :** `04-agentic-workflows`

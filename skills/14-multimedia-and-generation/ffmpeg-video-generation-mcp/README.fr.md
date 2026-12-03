@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pattern architectural pour construire un serveur MCP qui délègue les tâches multimédia à FFmpeg pour la génération programmatique de vidéo et d'audio.
+Pattern architectural pour construire un serveur MCP qui délègue les tâches multimédia à FFmpeg pour la génération programmatique de vidéo et d'audio. À utiliser quand un agent doit produire de la vidéo ou de l'audio.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pattern architectural pour construire un serveur MCP qui délègue les tâches m
 ---
 
 ## Description
-Pattern architectural pour construire un serveur MCP qui délègue les tâches multimédia à FFmpeg pour la génération programmatique de vidéo et d'audio.
+Pattern architectural pour construire un serveur MCP qui délègue les tâches multimédia à FFmpeg pour la génération programmatique de vidéo et d'audio. À utiliser quand un agent doit produire de la vidéo ou de l'audio.
 
 ## Domaine & Metadata
 - **Domaine :** `14-multimedia-and-generation`

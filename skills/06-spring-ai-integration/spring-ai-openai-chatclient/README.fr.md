@@ -3,7 +3,7 @@
 
 <div align="center">
 
-L'API fluente ChatClient de Spring AI face à OpenAI, et BeanOutputConverter pour transformer une réponse du modèle en objet Java typé plutôt qu'en chaîne à parser à la main.
+L'API fluente ChatClient de Spring AI face à OpenAI, et BeanOutputConverter pour transformer une réponse du modèle en objet Java typé plutôt qu'en chaîne à parser à la main. À utiliser pour appeler OpenAI depuis Spring Boot.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ L'API fluente ChatClient de Spring AI face à OpenAI, et BeanOutputConverter pou
 ---
 
 ## Description
-L'API fluente ChatClient de Spring AI face à OpenAI, et BeanOutputConverter pour transformer une réponse du modèle en objet Java typé plutôt qu'en chaîne à parser à la main.
+L'API fluente ChatClient de Spring AI face à OpenAI, et BeanOutputConverter pour transformer une réponse du modèle en objet Java typé plutôt qu'en chaîne à parser à la main. À utiliser pour appeler OpenAI depuis Spring Boot.
 
 ## Domaine & Metadata
 - **Domaine :** `06-spring-ai-integration`

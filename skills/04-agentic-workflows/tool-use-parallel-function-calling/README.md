@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Dispatching multiple independent tool calls from a single LLM turn concurrently instead of sequentially, to cut end-to-end agent latency.
+Dispatching multiple independent tool calls from a single LLM turn concurrently instead of sequentially, to cut end-to-end agent latency. Use when sequential tool calls make an agent slow.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Dispatching multiple independent tool calls from a single LLM turn concurrently 
 ---
 
 ## Description
-Dispatching multiple independent tool calls from a single LLM turn concurrently instead of sequentially, to cut end-to-end agent latency.
+Dispatching multiple independent tool calls from a single LLM turn concurrently instead of sequentially, to cut end-to-end agent latency. Use when sequential tool calls make an agent slow.
 
 ## Domain & Metadata
 - **Domain:** `04-agentic-workflows`

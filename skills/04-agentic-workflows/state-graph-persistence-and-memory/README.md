@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural pattern for persisting multi-agent state graphs using checkpoints to enable time-travel debugging and human-in-the-loop approvals.
+Architectural pattern for persisting multi-agent state graphs using checkpoints to enable time-travel debugging and human-in-the-loop approvals. Use when an agent run must pause and resume.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural pattern for persisting multi-agent state graphs using checkpoints 
 ---
 
 ## Description
-Architectural pattern for persisting multi-agent state graphs using checkpoints to enable time-travel debugging and human-in-the-loop approvals.
+Architectural pattern for persisting multi-agent state graphs using checkpoints to enable time-travel debugging and human-in-the-loop approvals. Use when an agent run must pause and resume.
 
 ## Domain & Metadata
 - **Domain:** `04-agentic-workflows`

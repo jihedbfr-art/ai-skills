@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Patterns de production pour l'ingénierie de prompt : délimiteurs XML, séparation des instructions système et sorties structurées.
+Patterns de production pour l'ingénierie de prompt : délimiteurs XML, séparation des instructions système et sorties structurées. À utiliser pour écrire ou corriger un prompt système.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Patterns de production pour l'ingénierie de prompt : délimiteurs XML, séparat
 ---
 
 ## Description
-Patterns de production pour l'ingénierie de prompt : délimiteurs XML, séparation des instructions système et sorties structurées.
+Patterns de production pour l'ingénierie de prompt : délimiteurs XML, séparation des instructions système et sorties structurées. À utiliser pour écrire ou corriger un prompt système.
 
 ## Domaine & Metadata
 - **Domaine :** `02-prompt-and-context-engineering`

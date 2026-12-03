@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Directives d'optimisation des performances et de réglage des index pour PostgreSQL PGVector avec des index HNSW.
+Directives d'optimisation des performances et de réglage des index pour PostgreSQL PGVector avec des index HNSW. À utiliser quand les requêtes pgvector sont lentes ou que le rappel baisse.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Directives d'optimisation des performances et de réglage des index pour Postgre
 ---
 
 ## Description
-Directives d'optimisation des performances et de réglage des index pour PostgreSQL PGVector avec des index HNSW.
+Directives d'optimisation des performances et de réglage des index pour PostgreSQL PGVector avec des index HNSW. À utiliser quand les requêtes pgvector sont lentes ou que le rappel baisse.
 
 ## Domaine & Metadata
 - **Domaine :** `07-vector-databases-and-embeddings`

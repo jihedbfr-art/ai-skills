@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Cadre d'évaluation quantitative pour les systèmes RAG basé sur les métriques Faithfulness, Answer Relevancy et Context Precision.
+Cadre d'évaluation quantitative pour les systèmes RAG basé sur les métriques Faithfulness, Answer Relevancy et Context Precision. À utiliser pour mesurer si un changement a amélioré un RAG.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Cadre d'évaluation quantitative pour les systèmes RAG basé sur les métriques
 ---
 
 ## Description
-Cadre d'évaluation quantitative pour les systèmes RAG basé sur les métriques Faithfulness, Answer Relevancy et Context Precision.
+Cadre d'évaluation quantitative pour les systèmes RAG basé sur les métriques Faithfulness, Answer Relevancy et Context Precision. À utiliser pour mesurer si un changement a amélioré un RAG.
 
 ## Domaine & Metadata
 - **Domaine :** `09-evaluations-and-observability`

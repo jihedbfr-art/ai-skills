@@ -3,7 +3,7 @@
 
 <div align="center">
 
-R1 was trained by reinforcement learning to find its own reasoning path, which is why system prompts and few-shot examples degrade it. What to send instead, and what it costs to self-host.
+R1 was trained by reinforcement learning to find its own reasoning path, which is why system prompts and few-shot examples degrade it. What to send instead, and what it costs to self-host. Use when prompting or hosting DeepSeek R1.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ R1 was trained by reinforcement learning to find its own reasoning path, which i
 ---
 
 ## Description
-R1 was trained by reinforcement learning to find its own reasoning path, which is why system prompts and few-shot examples degrade it. What to send instead, and what it costs to self-host.
+R1 was trained by reinforcement learning to find its own reasoning path, which is why system prompts and few-shot examples degrade it. What to send instead, and what it costs to self-host. Use when prompting or hosting DeepSeek R1.
 
 ## Domain & Metadata
 - **Domain:** `15-frontier-models-and-trends`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Why naive top-k retrieval returns confident nonsense, and the three fixes that address it: parent-child chunking, cross-encoder re-ranking, and graph retrieval.
+Why naive top-k retrieval returns confident nonsense, and the three fixes that address it: parent-child chunking, cross-encoder re-ranking, and graph retrieval. Use when a RAG app answers wrongly with confidence.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Why naive top-k retrieval returns confident nonsense, and the three fixes that a
 ---
 
 ## Description
-Why naive top-k retrieval returns confident nonsense, and the three fixes that address it: parent-child chunking, cross-encoder re-ranking, and graph retrieval.
+Why naive top-k retrieval returns confident nonsense, and the three fixes that address it: parent-child chunking, cross-encoder re-ranking, and graph retrieval. Use when a RAG app answers wrongly with confidence.
 
 ## Domain & Metadata
 - **Domain:** `03-rag-architectures`

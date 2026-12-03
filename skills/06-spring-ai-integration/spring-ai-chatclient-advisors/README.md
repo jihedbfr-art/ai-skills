@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Enterprise Java patterns for Spring AI 1.0 using ChatClient fluent API, Advisors chain, and Spring Data PGVector.
+Enterprise Java patterns for Spring AI 1.0 using ChatClient fluent API, Advisors chain, and Spring Data PGVector. Use when adding memory or RAG to a Spring AI app.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Enterprise Java patterns for Spring AI 1.0 using ChatClient fluent API, Advisors
 ---
 
 ## Description
-Enterprise Java patterns for Spring AI 1.0 using ChatClient fluent API, Advisors chain, and Spring Data PGVector.
+Enterprise Java patterns for Spring AI 1.0 using ChatClient fluent API, Advisors chain, and Spring Data PGVector. Use when adding memory or RAG to a Spring AI app.
 
 ## Domain & Metadata
 - **Domain:** `06-spring-ai-integration`

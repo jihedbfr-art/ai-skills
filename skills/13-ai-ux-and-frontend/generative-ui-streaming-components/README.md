@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural pattern for rendering dynamic, AI-generated UI components (Generative UI) to the client by streaming structural JSON and resolving components on the frontend.
+Architectural pattern for rendering dynamic, AI-generated UI components (Generative UI) to the client by streaming structural JSON and resolving components on the frontend. Use when a model's output should render as UI.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural pattern for rendering dynamic, AI-generated UI components (Generat
 ---
 
 ## Description
-Architectural pattern for rendering dynamic, AI-generated UI components (Generative UI) to the client by streaming structural JSON and resolving components on the frontend.
+Architectural pattern for rendering dynamic, AI-generated UI components (Generative UI) to the client by streaming structural JSON and resolving components on the frontend. Use when a model's output should render as UI.
 
 ## Domain & Metadata
 - **Domain:** `13-ai-ux-and-frontend`

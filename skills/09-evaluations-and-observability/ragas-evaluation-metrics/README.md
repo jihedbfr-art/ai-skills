@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Quantitative evaluation framework for RAG systems using Faithfulness, Answer Relevancy, and Context Precision metrics.
+Quantitative evaluation framework for RAG systems using Faithfulness, Answer Relevancy, and Context Precision metrics. Use when measuring whether a RAG change helped.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Quantitative evaluation framework for RAG systems using Faithfulness, Answer Rel
 ---
 
 ## Description
-Quantitative evaluation framework for RAG systems using Faithfulness, Answer Relevancy, and Context Precision metrics.
+Quantitative evaluation framework for RAG systems using Faithfulness, Answer Relevancy, and Context Precision metrics. Use when measuring whether a RAG change helped.
 
 ## Domain & Metadata
 - **Domain:** `09-evaluations-and-observability`

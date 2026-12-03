@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Patterns Java d'entreprise pour Spring AI 1.0 utilisant l'API fluide ChatClient, la chaîne d'Advisors et Spring Data PGVector.
+Patterns Java d'entreprise pour Spring AI 1.0 utilisant l'API fluide ChatClient, la chaîne d'Advisors et Spring Data PGVector. À utiliser pour ajouter mémoire ou RAG à une application Spring AI.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Patterns Java d'entreprise pour Spring AI 1.0 utilisant l'API fluide ChatClient,
 ---
 
 ## Description
-Patterns Java d'entreprise pour Spring AI 1.0 utilisant l'API fluide ChatClient, la chaîne d'Advisors et Spring Data PGVector.
+Patterns Java d'entreprise pour Spring AI 1.0 utilisant l'API fluide ChatClient, la chaîne d'Advisors et Spring Data PGVector. À utiliser pour ajouter mémoire ou RAG à une application Spring AI.
 
 ## Domaine & Metadata
 - **Domaine :** `06-spring-ai-integration`

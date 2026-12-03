@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Régler la quantité de raisonnement dépensée à l'inférence par requête (extended thinking / reasoning tokens) comme un curseur coût-qualité délibéré plutôt qu'un réglage fixe par défaut.
+Régler la quantité de raisonnement dépensée à l'inférence par requête (extended thinking / reasoning tokens) comme un curseur coût-qualité délibéré plutôt qu'un réglage fixe par défaut. À utiliser pour régler combien un modèle doit réfléchir.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Régler la quantité de raisonnement dépensée à l'inférence par requête (ex
 ---
 
 ## Description
-Régler la quantité de raisonnement dépensée à l'inférence par requête (extended thinking / reasoning tokens) comme un curseur coût-qualité délibéré plutôt qu'un réglage fixe par défaut.
+Régler la quantité de raisonnement dépensée à l'inférence par requête (extended thinking / reasoning tokens) comme un curseur coût-qualité délibéré plutôt qu'un réglage fixe par défaut. À utiliser pour régler combien un modèle doit réfléchir.
 
 ## Domaine & Metadata
 - **Domaine :** `15-frontier-models-and-trends`

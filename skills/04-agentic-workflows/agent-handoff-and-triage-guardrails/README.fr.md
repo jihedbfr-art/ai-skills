@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Router une requête d'un agent de triage vers un spécialiste, et pourquoi le garde-fou appartient à l'outil que le spécialiste appelle, et non à la consigne qui lui demande de bien se tenir.
+Router une requête d'un agent de triage vers un spécialiste, et pourquoi le garde-fou appartient à l'outil que le spécialiste appelle, et non à la consigne qui lui demande de bien se tenir. À utiliser quand un agent passe la main à des spécialistes.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Router une requête d'un agent de triage vers un spécialiste, et pourquoi le ga
 ---
 
 ## Description
-Router une requête d'un agent de triage vers un spécialiste, et pourquoi le garde-fou appartient à l'outil que le spécialiste appelle, et non à la consigne qui lui demande de bien se tenir.
+Router une requête d'un agent de triage vers un spécialiste, et pourquoi le garde-fou appartient à l'outil que le spécialiste appelle, et non à la consigne qui lui demande de bien se tenir. À utiliser quand un agent passe la main à des spécialistes.
 
 ## Domaine & Metadata
 - **Domaine :** `04-agentic-workflows`

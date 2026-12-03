@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Faire tourner des modèles sur sa propre machine avec Ollama : installation, récupération des modèles, et le calcul mémoire qui décide de la quantification qui tient réellement.
+Faire tourner des modèles sur sa propre machine avec Ollama : installation, récupération des modèles, et le calcul mémoire qui décide de la quantification qui tient réellement. À utiliser pour faire tourner un modèle sur sa propre machine.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Faire tourner des modèles sur sa propre machine avec Ollama : installation, ré
 ---
 
 ## Description
-Faire tourner des modèles sur sa propre machine avec Ollama : installation, récupération des modèles, et le calcul mémoire qui décide de la quantification qui tient réellement.
+Faire tourner des modèles sur sa propre machine avec Ollama : installation, récupération des modèles, et le calcul mémoire qui décide de la quantification qui tient réellement. À utiliser pour faire tourner un modèle sur sa propre machine.
 
 ## Domaine & Metadata
 - **Domaine :** `01-llm-foundations-and-models`

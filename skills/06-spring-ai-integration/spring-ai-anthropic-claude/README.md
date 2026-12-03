@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Wiring Anthropic Claude into a Spring Boot application through Spring AI, including tool calling and the cost model that decides how much context you can afford.
+Wiring Anthropic Claude into a Spring Boot application through Spring AI, including tool calling and the cost model that decides how much context you can afford. Use when calling Claude from Spring Boot.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Wiring Anthropic Claude into a Spring Boot application through Spring AI, includ
 ---
 
 ## Description
-Wiring Anthropic Claude into a Spring Boot application through Spring AI, including tool calling and the cost model that decides how much context you can afford.
+Wiring Anthropic Claude into a Spring Boot application through Spring AI, including tool calling and the cost model that decides how much context you can afford. Use when calling Claude from Spring Boot.
 
 ## Domain & Metadata
 - **Domain:** `06-spring-ai-integration`

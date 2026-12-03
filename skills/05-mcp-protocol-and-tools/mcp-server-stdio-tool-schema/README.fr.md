@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Spécifications du protocole et patterns d'implémentation pour les serveurs MCP (Model Context Protocol) utilisant le transport stdio et des outils décrits en JSON-Schema.
+Spécifications du protocole et patterns d'implémentation pour les serveurs MCP (Model Context Protocol) utilisant le transport stdio et des outils décrits en JSON-Schema. À utiliser pour construire un serveur MCP local.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Spécifications du protocole et patterns d'implémentation pour les serveurs MCP
 ---
 
 ## Description
-Spécifications du protocole et patterns d'implémentation pour les serveurs MCP (Model Context Protocol) utilisant le transport stdio et des outils décrits en JSON-Schema.
+Spécifications du protocole et patterns d'implémentation pour les serveurs MCP (Model Context Protocol) utilisant le transport stdio et des outils décrits en JSON-Schema. À utiliser pour construire un serveur MCP local.
 
 ## Domaine & Metadata
 - **Domaine :** `05-mcp-protocol-and-tools`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Implementation guidelines for structural reasoning using Chain-of-Thought (CoT) and ReAct (Reasoning and Acting) prompting techniques.
+Implementation guidelines for structural reasoning using Chain-of-Thought (CoT) and ReAct (Reasoning and Acting) prompting techniques. Use when a task needs step-by-step reasoning or tool loops.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Implementation guidelines for structural reasoning using Chain-of-Thought (CoT) 
 ---
 
 ## Description
-Implementation guidelines for structural reasoning using Chain-of-Thought (CoT) and ReAct (Reasoning and Acting) prompting techniques.
+Implementation guidelines for structural reasoning using Chain-of-Thought (CoT) and ReAct (Reasoning and Acting) prompting techniques. Use when a task needs step-by-step reasoning or tool loops.
 
 ## Domain & Metadata
 - **Domain:** `02-prompt-and-context-engineering`

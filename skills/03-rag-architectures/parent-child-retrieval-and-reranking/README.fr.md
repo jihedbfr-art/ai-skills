@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pourquoi une récupération top-k naïve renvoie des absurdités assurées, et les trois corrections qui y répondent : découpage parent-enfant, re-ranking par cross-encoder, et récupération par graphe.
+Pourquoi une récupération top-k naïve renvoie des absurdités assurées, et les trois corrections qui y répondent : découpage parent-enfant, re-ranking par cross-encoder, et récupération par graphe. À utiliser quand une application RAG se trompe avec assurance.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pourquoi une récupération top-k naïve renvoie des absurdités assurées, et l
 ---
 
 ## Description
-Pourquoi une récupération top-k naïve renvoie des absurdités assurées, et les trois corrections qui y répondent : découpage parent-enfant, re-ranking par cross-encoder, et récupération par graphe.
+Pourquoi une récupération top-k naïve renvoie des absurdités assurées, et les trois corrections qui y répondent : découpage parent-enfant, re-ranking par cross-encoder, et récupération par graphe. À utiliser quand une application RAG se trompe avec assurance.
 
 ## Domaine & Metadata
 - **Domaine :** `03-rag-architectures`

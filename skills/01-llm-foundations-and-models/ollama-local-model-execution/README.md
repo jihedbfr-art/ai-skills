@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Running models on your own hardware with Ollama: installation, model pulling, and the memory arithmetic that decides which quantization actually fits.
+Running models on your own hardware with Ollama: installation, model pulling, and the memory arithmetic that decides which quantization actually fits. Use when running a model on your own machine.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Running models on your own hardware with Ollama: installation, model pulling, an
 ---
 
 ## Description
-Running models on your own hardware with Ollama: installation, model pulling, and the memory arithmetic that decides which quantization actually fits.
+Running models on your own hardware with Ollama: installation, model pulling, and the memory arithmetic that decides which quantization actually fits. Use when running a model on your own machine.
 
 ## Domain & Metadata
 - **Domain:** `01-llm-foundations-and-models`

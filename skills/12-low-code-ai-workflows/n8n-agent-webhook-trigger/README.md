@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural pattern for building webhook-triggered AI agents in n8n with dynamic memory and tool orchestration.
+Architectural pattern for building webhook-triggered AI agents in n8n with dynamic memory and tool orchestration. Use when an n8n agent should start from a webhook.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural pattern for building webhook-triggered AI agents in n8n with dynam
 ---
 
 ## Description
-Architectural pattern for building webhook-triggered AI agents in n8n with dynamic memory and tool orchestration.
+Architectural pattern for building webhook-triggered AI agents in n8n with dynamic memory and tool orchestration. Use when an n8n agent should start from a webhook.
 
 ## Domain & Metadata
 - **Domain:** `12-low-code-ai-workflows`

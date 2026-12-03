@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Ce qu'une image coûte réellement en tokens sur GPT-4o, la forme d'une requête multimodale, et la structure de prompt qui évite la dégradation silencieuse d'un contexte long.
+Ce qu'une image coûte réellement en tokens sur GPT-4o, la forme d'une requête multimodale, et la structure de prompt qui évite la dégradation silencieuse d'un contexte long. À utiliser avant d'envoyer des images ou un long contexte à GPT-4o.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Ce qu'une image coûte réellement en tokens sur GPT-4o, la forme d'une requête
 ---
 
 ## Description
-Ce qu'une image coûte réellement en tokens sur GPT-4o, la forme d'une requête multimodale, et la structure de prompt qui évite la dégradation silencieuse d'un contexte long.
+Ce qu'une image coûte réellement en tokens sur GPT-4o, la forme d'une requête multimodale, et la structure de prompt qui évite la dégradation silencieuse d'un contexte long. À utiliser avant d'envoyer des images ou un long contexte à GPT-4o.
 
 ## Domaine & Metadata
 - **Domaine :** `01-llm-foundations-and-models`

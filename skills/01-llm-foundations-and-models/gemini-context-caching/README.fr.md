@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Quand le même contexte volumineux est renvoyé à chaque requête, le mettre en cache côté serveur fait passer la facture de linéaire à quasi plate. L'API, l'arbitrage sur le TTL, et la formule du point d'équilibre.
+Quand le même contexte volumineux est renvoyé à chaque requête, le mettre en cache côté serveur fait passer la facture de linéaire à quasi plate. L'API, l'arbitrage sur le TTL, et la formule du point d'équilibre. À utiliser quand les requêtes renvoient toujours le même gros contexte.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Quand le même contexte volumineux est renvoyé à chaque requête, le mettre en
 ---
 
 ## Description
-Quand le même contexte volumineux est renvoyé à chaque requête, le mettre en cache côté serveur fait passer la facture de linéaire à quasi plate. L'API, l'arbitrage sur le TTL, et la formule du point d'équilibre.
+Quand le même contexte volumineux est renvoyé à chaque requête, le mettre en cache côté serveur fait passer la facture de linéaire à quasi plate. L'API, l'arbitrage sur le TTL, et la formule du point d'équilibre. À utiliser quand les requêtes renvoient toujours le même gros contexte.
 
 ## Domaine & Metadata
 - **Domaine :** `01-llm-foundations-and-models`

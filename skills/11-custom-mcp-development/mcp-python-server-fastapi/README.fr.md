@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pattern architectural pour construire des serveurs MCP (Model Context Protocol) personnalisés en Python, avec transport SSE et FastAPI, pour des intégrations d'entreprise.
+Pattern architectural pour construire des serveurs MCP (Model Context Protocol) personnalisés en Python, avec transport SSE et FastAPI, pour des intégrations d'entreprise. À utiliser pour écrire un serveur MCP en Python.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pattern architectural pour construire des serveurs MCP (Model Context Protocol) 
 ---
 
 ## Description
-Pattern architectural pour construire des serveurs MCP (Model Context Protocol) personnalisés en Python, avec transport SSE et FastAPI, pour des intégrations d'entreprise.
+Pattern architectural pour construire des serveurs MCP (Model Context Protocol) personnalisés en Python, avec transport SSE et FastAPI, pour des intégrations d'entreprise. À utiliser pour écrire un serveur MCP en Python.
 
 ## Domaine & Metadata
 - **Domaine :** `11-custom-mcp-development`

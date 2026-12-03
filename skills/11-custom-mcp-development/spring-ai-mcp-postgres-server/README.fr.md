@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Exposer PostgreSQL à un agent sous forme d'outils MCP depuis une application Spring Boot, avec la frontière lecture seule appliquée dans l'outil plutôt que confiée au prompt.
+Exposer PostgreSQL à un agent sous forme d'outils MCP depuis une application Spring Boot, avec la frontière lecture seule appliquée dans l'outil plutôt que confiée au prompt. À utiliser pour donner à un agent l'accès à une base.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Exposer PostgreSQL à un agent sous forme d'outils MCP depuis une application Sp
 ---
 
 ## Description
-Exposer PostgreSQL à un agent sous forme d'outils MCP depuis une application Spring Boot, avec la frontière lecture seule appliquée dans l'outil plutôt que confiée au prompt.
+Exposer PostgreSQL à un agent sous forme d'outils MCP depuis une application Spring Boot, avec la frontière lecture seule appliquée dans l'outil plutôt que confiée au prompt. À utiliser pour donner à un agent l'accès à une base.
 
 ## Domaine & Metadata
 - **Domaine :** `11-custom-mcp-development`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-One model for everything is either too expensive or too shallow. A cheap heuristic router in front of a fast model, a reasoning model, and a local one, with the observability to prove it routed correctly.
+One model for everything is either too expensive or too shallow. A cheap heuristic router in front of a fast model, a reasoning model, and a local one, with the observability to prove it routed correctly. Use when one model is too costly or too weak.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ One model for everything is either too expensive or too shallow. A cheap heurist
 ---
 
 ## Description
-One model for everything is either too expensive or too shallow. A cheap heuristic router in front of a fast model, a reasoning model, and a local one, with the observability to prove it routed correctly.
+One model for everything is either too expensive or too shallow. A cheap heuristic router in front of a fast model, a reasoning model, and a local one, with the observability to prove it routed correctly. Use when one model is too costly or too weak.
 
 ## Domain & Metadata
 - **Domain:** `04-agentic-workflows`

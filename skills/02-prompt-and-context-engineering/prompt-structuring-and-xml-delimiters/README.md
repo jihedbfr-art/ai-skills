@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Production patterns for prompt engineering using XML tag boundaries, system instructions separation, and structured outputs.
+Production patterns for prompt engineering using XML tag boundaries, system instructions separation, and structured outputs. Use when writing or fixing a system prompt.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Production patterns for prompt engineering using XML tag boundaries, system inst
 ---
 
 ## Description
-Production patterns for prompt engineering using XML tag boundaries, system instructions separation, and structured outputs.
+Production patterns for prompt engineering using XML tag boundaries, system instructions separation, and structured outputs. Use when writing or fixing a system prompt.
 
 ## Domain & Metadata
 - **Domain:** `02-prompt-and-context-engineering`

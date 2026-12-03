@@ -3,7 +3,7 @@
 
 <div align="center">
 
-The Runnable protocol behind LCEL, and the composition patterns (sequential, parallel, branching) that make a pipeline streamable and debuggable rather than a nest of callbacks.
+The Runnable protocol behind LCEL, and the composition patterns (sequential, parallel, branching) that make a pipeline streamable and debuggable rather than a nest of callbacks. Use when composing LangChain steps into a pipeline.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ The Runnable protocol behind LCEL, and the composition patterns (sequential, par
 ---
 
 ## Description
-The Runnable protocol behind LCEL, and the composition patterns (sequential, parallel, branching) that make a pipeline streamable and debuggable rather than a nest of callbacks.
+The Runnable protocol behind LCEL, and the composition patterns (sequential, parallel, branching) that make a pipeline streamable and debuggable rather than a nest of callbacks. Use when composing LangChain steps into a pipeline.
 
 ## Domain & Metadata
 - **Domain:** `04-agentic-workflows`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Les 10 risques OWASP des applications LLM, ce à quoi chacun ressemble en production, et le garde-fou qui le neutralise réellement.
+Les 10 risques OWASP des applications LLM, ce à quoi chacun ressemble en production, et le garde-fou qui le neutralise réellement. À utiliser pour une revue de sécurité d'une application LLM.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Les 10 risques OWASP des applications LLM, ce à quoi chacun ressemble en produc
 ---
 
 ## Description
-Les 10 risques OWASP des applications LLM, ce à quoi chacun ressemble en production, et le garde-fou qui le neutralise réellement.
+Les 10 risques OWASP des applications LLM, ce à quoi chacun ressemble en production, et le garde-fou qui le neutralise réellement. À utiliser pour une revue de sécurité d'une application LLM.
 
 ## Domaine & Metadata
 - **Domaine :** `08-ai-security-and-guardrails`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural pattern for building custom Model Context Protocol (MCP) servers using Python, SSE transport, and FastAPI for enterprise integrations.
+Architectural pattern for building custom Model Context Protocol (MCP) servers using Python, SSE transport, and FastAPI for enterprise integrations. Use when writing an MCP server in Python.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural pattern for building custom Model Context Protocol (MCP) servers u
 ---
 
 ## Description
-Architectural pattern for building custom Model Context Protocol (MCP) servers using Python, SSE transport, and FastAPI for enterprise integrations.
+Architectural pattern for building custom Model Context Protocol (MCP) servers using Python, SSE transport, and FastAPI for enterprise integrations. Use when writing an MCP server in Python.
 
 ## Domain & Metadata
 - **Domain:** `11-custom-mcp-development`

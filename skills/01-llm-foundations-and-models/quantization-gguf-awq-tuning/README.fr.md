@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Directives architecturales pour l'exécution de LLM en local avec les formats de quantization GGUF et AWQ, afin d'équilibrer l'usage VRAM et la précision du modèle.
+Directives architecturales pour l'exécution de LLM en local avec les formats de quantization GGUF et AWQ, afin d'équilibrer l'usage VRAM et la précision du modèle. À utiliser quand un modèle local doit tenir dans une VRAM limitée.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Directives architecturales pour l'exécution de LLM en local avec les formats de
 ---
 
 ## Description
-Directives architecturales pour l'exécution de LLM en local avec les formats de quantization GGUF et AWQ, afin d'équilibrer l'usage VRAM et la précision du modèle.
+Directives architecturales pour l'exécution de LLM en local avec les formats de quantization GGUF et AWQ, afin d'équilibrer l'usage VRAM et la précision du modèle. À utiliser quand un modèle local doit tenir dans une VRAM limitée.
 
 ## Domaine & Metadata
 - **Domaine :** `01-llm-foundations-and-models`

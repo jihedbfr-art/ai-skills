@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural workflow for utilizing AI coding agents to autonomously generate, execute, and fix JUnit/PyTest unit tests.
+Architectural workflow for utilizing AI coding agents to autonomously generate, execute, and fix JUnit/PyTest unit tests. Use when asking an agent to write unit tests.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural workflow for utilizing AI coding agents to autonomously generate, 
 ---
 
 ## Description
-Architectural workflow for utilizing AI coding agents to autonomously generate, execute, and fix JUnit/PyTest unit tests.
+Architectural workflow for utilizing AI coding agents to autonomously generate, execute, and fix JUnit/PyTest unit tests. Use when asking an agent to write unit tests.
 
 ## Domain & Metadata
 - **Domain:** `10-coding-agents-and-workflow`

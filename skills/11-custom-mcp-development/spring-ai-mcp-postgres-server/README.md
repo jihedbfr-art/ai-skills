@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Exposing PostgreSQL to an agent as MCP tools from a Spring Boot application, with the read-only boundary enforced in the tool rather than trusted to the prompt.
+Exposing PostgreSQL to an agent as MCP tools from a Spring Boot application, with the read-only boundary enforced in the tool rather than trusted to the prompt. Use when giving an agent database access.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Exposing PostgreSQL to an agent as MCP tools from a Spring Boot application, wit
 ---
 
 ## Description
-Exposing PostgreSQL to an agent as MCP tools from a Spring Boot application, with the read-only boundary enforced in the tool rather than trusted to the prompt.
+Exposing PostgreSQL to an agent as MCP tools from a Spring Boot application, with the read-only boundary enforced in the tool rather than trusted to the prompt. Use when giving an agent database access.
 
 ## Domain & Metadata
 - **Domain:** `11-custom-mcp-development`

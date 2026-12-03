@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Tuning how much inference-time reasoning a model spends per request (extended thinking / reasoning tokens) as a deliberate cost-quality dial instead of a fixed default.
+Tuning how much inference-time reasoning a model spends per request (extended thinking / reasoning tokens) as a deliberate cost-quality dial instead of a fixed default. Use when setting how much a model should think.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Tuning how much inference-time reasoning a model spends per request (extended th
 ---
 
 ## Description
-Tuning how much inference-time reasoning a model spends per request (extended thinking / reasoning tokens) as a deliberate cost-quality dial instead of a fixed default.
+Tuning how much inference-time reasoning a model spends per request (extended thinking / reasoning tokens) as a deliberate cost-quality dial instead of a fixed default. Use when setting how much a model should think.
 
 ## Domain & Metadata
 - **Domain:** `15-frontier-models-and-trends`

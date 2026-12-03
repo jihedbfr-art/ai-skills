@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Routing a request from a triage agent to a specialist, and why the guardrail belongs in the tool the specialist calls rather than in the instruction telling it to behave.
+Routing a request from a triage agent to a specialist, and why the guardrail belongs in the tool the specialist calls rather than in the instruction telling it to behave. Use when one agent hands requests to specialists.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Routing a request from a triage agent to a specialist, and why the guardrail bel
 ---
 
 ## Description
-Routing a request from a triage agent to a specialist, and why the guardrail belongs in the tool the specialist calls rather than in the instruction telling it to behave.
+Routing a request from a triage agent to a specialist, and why the guardrail belongs in the tool the specialist calls rather than in the instruction telling it to behave. Use when one agent hands requests to specialists.
 
 ## Domain & Metadata
 - **Domain:** `04-agentic-workflows`

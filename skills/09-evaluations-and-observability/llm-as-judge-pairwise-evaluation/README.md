@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Using an LLM to compare two candidate outputs (A/B) against a rubric instead of scoring each in isolation, to reduce judge score variance.
+Using an LLM to compare two candidate outputs (A/B) against a rubric instead of scoring each in isolation, to reduce judge score variance. Use when choosing between two prompts or models.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Using an LLM to compare two candidate outputs (A/B) against a rubric instead of 
 ---
 
 ## Description
-Using an LLM to compare two candidate outputs (A/B) against a rubric instead of scoring each in isolation, to reduce judge score variance.
+Using an LLM to compare two candidate outputs (A/B) against a rubric instead of scoring each in isolation, to reduce judge score variance. Use when choosing between two prompts or models.
 
 ## Domain & Metadata
 - **Domain:** `09-evaluations-and-observability`
