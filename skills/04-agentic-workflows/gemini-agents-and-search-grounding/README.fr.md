@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Construire des agents sur l'API Agents de Gemini avec grounding Google Search, et le coût par requête que le grounding ajoute au-dessus des tokens.
+Construire des agents sur l'API Agents de Gemini avec grounding Google Search, et le coût par requête que le grounding ajoute au-dessus des tokens. À utiliser quand un agent Gemini a besoin de résultats web à jour.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Construire des agents sur l'API Agents de Gemini avec grounding Google Search, e
 ---
 
 ## Description
-Construire des agents sur l'API Agents de Gemini avec grounding Google Search, et le coût par requête que le grounding ajoute au-dessus des tokens.
+Construire des agents sur l'API Agents de Gemini avec grounding Google Search, et le coût par requête que le grounding ajoute au-dessus des tokens. À utiliser quand un agent Gemini a besoin de résultats web à jour.
 
 ## Domaine & Metadata
 - **Domaine :** `04-agentic-workflows`

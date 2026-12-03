@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Stratégies RAG avancées combinant chunking sémantique des documents et filtrage de métadonnées par correspondance exacte pour améliorer la précision de récupération.
+Stratégies RAG avancées combinant chunking sémantique des documents et filtrage de métadonnées par correspondance exacte pour améliorer la précision de récupération. À utiliser quand le RAG renvoie des passages hors sujet ou mal découpés.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Stratégies RAG avancées combinant chunking sémantique des documents et filtra
 ---
 
 ## Description
-Stratégies RAG avancées combinant chunking sémantique des documents et filtrage de métadonnées par correspondance exacte pour améliorer la précision de récupération.
+Stratégies RAG avancées combinant chunking sémantique des documents et filtrage de métadonnées par correspondance exacte pour améliorer la précision de récupération. À utiliser quand le RAG renvoie des passages hors sujet ou mal découpés.
 
 ## Domaine & Metadata
 - **Domaine :** `03-rag-architectures`

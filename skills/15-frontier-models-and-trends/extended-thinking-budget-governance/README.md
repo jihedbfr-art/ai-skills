@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Reasoning tokens are billed and unbounded by default. This is the middleware pattern that assigns a thinking budget per request class instead of paying for depth nobody asked for.
+Reasoning tokens are billed and unbounded by default. This is the middleware pattern that assigns a thinking budget per request class instead of paying for depth nobody asked for. Use when reasoning tokens inflate the bill.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Reasoning tokens are billed and unbounded by default. This is the middleware pat
 ---
 
 ## Description
-Reasoning tokens are billed and unbounded by default. This is the middleware pattern that assigns a thinking budget per request class instead of paying for depth nobody asked for.
+Reasoning tokens are billed and unbounded by default. This is the middleware pattern that assigns a thinking budget per request class instead of paying for depth nobody asked for. Use when reasoning tokens inflate the bill.
 
 ## Domain & Metadata
 - **Domain:** `15-frontier-models-and-trends`

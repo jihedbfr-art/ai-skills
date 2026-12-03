@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Instrumenter une application LLM avec les traces LangSmith, puis transformer un jeu de réponses attendues en évaluation LLM-as-a-judge reproductible.
+Instrumenter une application LLM avec les traces LangSmith, puis transformer un jeu de réponses attendues en évaluation LLM-as-a-judge reproductible. À utiliser pour tracer ou évaluer avec LangSmith.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Instrumenter une application LLM avec les traces LangSmith, puis transformer un 
 ---
 
 ## Description
-Instrumenter une application LLM avec les traces LangSmith, puis transformer un jeu de réponses attendues en évaluation LLM-as-a-judge reproductible.
+Instrumenter une application LLM avec les traces LangSmith, puis transformer un jeu de réponses attendues en évaluation LLM-as-a-judge reproductible. À utiliser pour tracer ou évaluer avec LangSmith.
 
 ## Domaine & Metadata
 - **Domaine :** `09-evaluations-and-observability`

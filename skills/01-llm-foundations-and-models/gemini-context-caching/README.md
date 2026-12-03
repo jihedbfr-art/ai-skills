@@ -3,7 +3,7 @@
 
 <div align="center">
 
-When the same large context is sent on every request, caching it server-side changes the bill from linear to near-flat. The API, the TTL trade-off, and the break-even formula.
+When the same large context is sent on every request, caching it server-side changes the bill from linear to near-flat. The API, the TTL trade-off, and the break-even formula. Use when requests resend the same large context.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ When the same large context is sent on every request, caching it server-side cha
 ---
 
 ## Description
-When the same large context is sent on every request, caching it server-side changes the bill from linear to near-flat. The API, the TTL trade-off, and the break-even formula.
+When the same large context is sent on every request, caching it server-side changes the bill from linear to near-flat. The API, the TTL trade-off, and the break-even formula. Use when requests resend the same large context.
 
 ## Domain & Metadata
 - **Domain:** `01-llm-foundations-and-models`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pattern architectural pour enregistrer des méthodes Java comme outils IA via les annotations @Bean et @Description de Spring AI.
+Pattern architectural pour enregistrer des méthodes Java comme outils IA via les annotations @Bean et @Description de Spring AI. À utiliser pour exposer des méthodes Java à un modèle.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pattern architectural pour enregistrer des méthodes Java comme outils IA via le
 ---
 
 ## Description
-Pattern architectural pour enregistrer des méthodes Java comme outils IA via les annotations @Bean et @Description de Spring AI.
+Pattern architectural pour enregistrer des méthodes Java comme outils IA via les annotations @Bean et @Description de Spring AI. À utiliser pour exposer des méthodes Java à un modèle.
 
 ## Domaine & Metadata
 - **Domaine :** `06-spring-ai-integration`

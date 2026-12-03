@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Multi-agent design pattern using a centralized Supervisor agent to route tasks, evaluate worker outputs, and manage global state.
+Multi-agent design pattern using a centralized Supervisor agent to route tasks, evaluate worker outputs, and manage global state. Use when several agents need one coordinator.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Multi-agent design pattern using a centralized Supervisor agent to route tasks, 
 ---
 
 ## Description
-Multi-agent design pattern using a centralized Supervisor agent to route tasks, evaluate worker outputs, and manage global state.
+Multi-agent design pattern using a centralized Supervisor agent to route tasks, evaluate worker outputs, and manage global state. Use when several agents need one coordinator.
 
 ## Domain & Metadata
 - **Domain:** `04-agentic-workflows`

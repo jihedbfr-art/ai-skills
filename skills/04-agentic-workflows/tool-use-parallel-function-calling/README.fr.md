@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Distribuer plusieurs appels d'outils indépendants issus d'un même tour LLM de manière concurrente plutôt que séquentielle, pour réduire la latence globale de l'agent.
+Distribuer plusieurs appels d'outils indépendants issus d'un même tour LLM de manière concurrente plutôt que séquentielle, pour réduire la latence globale de l'agent. À utiliser quand des appels d'outils en série ralentissent un agent.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Distribuer plusieurs appels d'outils indépendants issus d'un même tour LLM de 
 ---
 
 ## Description
-Distribuer plusieurs appels d'outils indépendants issus d'un même tour LLM de manière concurrente plutôt que séquentielle, pour réduire la latence globale de l'agent.
+Distribuer plusieurs appels d'outils indépendants issus d'un même tour LLM de manière concurrente plutôt que séquentielle, pour réduire la latence globale de l'agent. À utiliser quand des appels d'outils en série ralentissent un agent.
 
 ## Domaine & Metadata
 - **Domaine :** `04-agentic-workflows`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural guidelines for LLM provider selection, context window decay management, tokenizer calculations, and pricing trade-offs.
+Architectural guidelines for LLM provider selection, context window decay management, tokenizer calculations, and pricing trade-offs. Use when choosing a model or estimating token cost.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural guidelines for LLM provider selection, context window decay manage
 ---
 
 ## Description
-Architectural guidelines for LLM provider selection, context window decay management, tokenizer calculations, and pricing trade-offs.
+Architectural guidelines for LLM provider selection, context window decay management, tokenizer calculations, and pricing trade-offs. Use when choosing a model or estimating token cost.
 
 ## Domain & Metadata
 - **Domain:** `01-llm-foundations-and-models`

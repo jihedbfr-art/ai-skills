@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Performance optimization and index tuning guidelines for PostgreSQL PGVector using HNSW indexes.
+Performance optimization and index tuning guidelines for PostgreSQL PGVector using HNSW indexes. Use when pgvector queries are slow or recall drops.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Performance optimization and index tuning guidelines for PostgreSQL PGVector usi
 ---
 
 ## Description
-Performance optimization and index tuning guidelines for PostgreSQL PGVector using HNSW indexes.
+Performance optimization and index tuning guidelines for PostgreSQL PGVector using HNSW indexes. Use when pgvector queries are slow or recall drops.
 
 ## Domain & Metadata
 - **Domain:** `07-vector-databases-and-embeddings`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural comparison of Frontier Models (OpenAI o1 vs Claude 3.5 Sonnet vs Gemini 1.5 Pro) for specific enterprise engineering use cases.
+Architectural comparison of Frontier Models (OpenAI o1 vs Claude 3.5 Sonnet vs Gemini 1.5 Pro) for specific enterprise engineering use cases. Use when comparing frontier models for a project.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural comparison of Frontier Models (OpenAI o1 vs Claude 3.5 Sonnet vs G
 ---
 
 ## Description
-Architectural comparison of Frontier Models (OpenAI o1 vs Claude 3.5 Sonnet vs Gemini 1.5 Pro) for specific enterprise engineering use cases.
+Architectural comparison of Frontier Models (OpenAI o1 vs Claude 3.5 Sonnet vs Gemini 1.5 Pro) for specific enterprise engineering use cases. Use when comparing frontier models for a project.
 
 ## Domain & Metadata
 - **Domain:** `15-frontier-models-and-trends`

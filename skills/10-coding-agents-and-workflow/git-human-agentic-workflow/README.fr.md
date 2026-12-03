@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Conventions de production pour les assistants de codage IA garantissant un style de commit humain, un historique Git propre, zéro trace d'IA et une autonomie sûre sur le dépôt.
+Conventions de production pour les assistants de codage IA garantissant un style de commit humain, un historique Git propre, zéro trace d'IA et une autonomie sûre sur le dépôt. À utiliser avant qu'un agent ne committe ou pousse du code.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Conventions de production pour les assistants de codage IA garantissant un style
 ---
 
 ## Description
-Conventions de production pour les assistants de codage IA garantissant un style de commit humain, un historique Git propre, zéro trace d'IA et une autonomie sûre sur le dépôt.
+Conventions de production pour les assistants de codage IA garantissant un style de commit humain, un historique Git propre, zéro trace d'IA et une autonomie sûre sur le dépôt. À utiliser avant qu'un agent ne committe ou pousse du code.
 
 ## Domaine & Metadata
 - **Domaine :** `10-coding-agents-and-workflow`

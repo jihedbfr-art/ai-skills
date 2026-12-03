@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Security patterns for mitigating direct and indirect prompt injection attacks, enforcing input sanitization, and output schema guardrails.
+Security patterns for mitigating direct and indirect prompt injection attacks, enforcing input sanitization, and output schema guardrails. Use when a model reads untrusted text.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Security patterns for mitigating direct and indirect prompt injection attacks, e
 ---
 
 ## Description
-Security patterns for mitigating direct and indirect prompt injection attacks, enforcing input sanitization, and output schema guardrails.
+Security patterns for mitigating direct and indirect prompt injection attacks, enforcing input sanitization, and output schema guardrails. Use when a model reads untrusted text.
 
 ## Domain & Metadata
 - **Domain:** `08-ai-security-and-guardrails`

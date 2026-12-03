@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Un modèle unique pour tout est soit trop cher, soit trop superficiel. Un routeur heuristique bon marché devant un modèle rapide, un modèle de raisonnement et un modèle local, avec l'observabilité qui prouve que le routage était correct.
+Un modèle unique pour tout est soit trop cher, soit trop superficiel. Un routeur heuristique bon marché devant un modèle rapide, un modèle de raisonnement et un modèle local, avec l'observabilité qui prouve que le routage était correct. À utiliser quand un seul modèle coûte trop ou ne suffit pas.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Un modèle unique pour tout est soit trop cher, soit trop superficiel. Un routeu
 ---
 
 ## Description
-Un modèle unique pour tout est soit trop cher, soit trop superficiel. Un routeur heuristique bon marché devant un modèle rapide, un modèle de raisonnement et un modèle local, avec l'observabilité qui prouve que le routage était correct.
+Un modèle unique pour tout est soit trop cher, soit trop superficiel. Un routeur heuristique bon marché devant un modèle rapide, un modèle de raisonnement et un modèle local, avec l'observabilité qui prouve que le routage était correct. À utiliser quand un seul modèle coûte trop ou ne suffit pas.
 
 ## Domaine & Metadata
 - **Domaine :** `04-agentic-workflows`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Workflow architectural pour utiliser des agents de codage IA afin de générer, exécuter et corriger de manière autonome des tests unitaires JUnit/PyTest.
+Workflow architectural pour utiliser des agents de codage IA afin de générer, exécuter et corriger de manière autonome des tests unitaires JUnit/PyTest. À utiliser pour faire écrire des tests unitaires par un agent.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Workflow architectural pour utiliser des agents de codage IA afin de générer, 
 ---
 
 ## Description
-Workflow architectural pour utiliser des agents de codage IA afin de générer, exécuter et corriger de manière autonome des tests unitaires JUnit/PyTest.
+Workflow architectural pour utiliser des agents de codage IA afin de générer, exécuter et corriger de manière autonome des tests unitaires JUnit/PyTest. À utiliser pour faire écrire des tests unitaires par un agent.
 
 ## Domaine & Metadata
 - **Domaine :** `10-coding-agents-and-workflow`

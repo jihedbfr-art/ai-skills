@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural guidelines for running local LLMs using GGUF and AWQ quantization formats to balance VRAM usage and model precision.
+Architectural guidelines for running local LLMs using GGUF and AWQ quantization formats to balance VRAM usage and model precision. Use when a local model must fit in limited VRAM.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural guidelines for running local LLMs using GGUF and AWQ quantization 
 ---
 
 ## Description
-Architectural guidelines for running local LLMs using GGUF and AWQ quantization formats to balance VRAM usage and model precision.
+Architectural guidelines for running local LLMs using GGUF and AWQ quantization formats to balance VRAM usage and model precision. Use when a local model must fit in limited VRAM.
 
 ## Domain & Metadata
 - **Domain:** `01-llm-foundations-and-models`

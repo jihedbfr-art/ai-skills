@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Directives d'implémentation du raisonnement structuré avec les techniques de prompting Chain-of-Thought (CoT) et ReAct (Reasoning and Acting).
+Directives d'implémentation du raisonnement structuré avec les techniques de prompting Chain-of-Thought (CoT) et ReAct (Reasoning and Acting). À utiliser quand une tâche demande un raisonnement par étapes ou une boucle d'outils.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Directives d'implémentation du raisonnement structuré avec les techniques de p
 ---
 
 ## Description
-Directives d'implémentation du raisonnement structuré avec les techniques de prompting Chain-of-Thought (CoT) et ReAct (Reasoning and Acting).
+Directives d'implémentation du raisonnement structuré avec les techniques de prompting Chain-of-Thought (CoT) et ReAct (Reasoning and Acting). À utiliser quand une tâche demande un raisonnement par étapes ou une boucle d'outils.
 
 ## Domaine & Metadata
 - **Domaine :** `02-prompt-and-context-engineering`

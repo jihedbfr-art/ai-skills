@@ -3,8 +3,8 @@ format: "v2"
 name: "cross-encoder-reranking"
 title: "Cross Encoder Reranking"
 title_fr: "Reranking par Cross-Encoder"
-description: "Adding a second-stage cross-encoder pass after vector/hybrid retrieval to re-score candidates jointly with the query, correcting for the recall-over-precision bias of embedding search."
-description_fr: "Ajouter une seconde passe de cross-encoder après la recherche vectorielle/hybride pour re-noter les candidats conjointement avec la requête, corrigeant le biais recall-sur-precision de la recherche par embeddings."
+description: "Adding a second-stage cross-encoder pass after vector/hybrid retrieval to re-score candidates jointly with the query, correcting for the recall-over-precision bias of embedding search. Use when retrieval finds the passage but ranks it too low."
+description_fr: "Ajouter une seconde passe de cross-encoder après la recherche vectorielle/hybride pour re-noter les candidats conjointement avec la requête, corrigeant le biais recall-sur-precision de la recherche par embeddings. À utiliser quand la recherche trouve le passage mais le classe trop bas."
 domain: "03-rag-architectures"
 tags: [rag, retrieval, engineering, best-practices]
 maturity: "stable"
@@ -75,4 +75,4 @@ For hosted alternatives (Cohere Rerank, Voyage rerank), the contract is identica
 
 ## Outputs
 - A precision-ordered subset (typically top-5 to top-8) passed to the LLM as context.
-- Measurable lift in `context_precision` (see [ragas-evaluation-metrics](../../09-evaluations-and-observability/ragas-evaluation-metrics/SKILL.md)) vs first-stage retrieval alone.
+- Measurable lift in `context_precision` (see [ragas-evaluation-metrics](https://github.com/jihedbfr-art/ai-skills/blob/main/skills/09-evaluations-and-observability/ragas-evaluation-metrics/SKILL.md)) vs first-stage retrieval alone.

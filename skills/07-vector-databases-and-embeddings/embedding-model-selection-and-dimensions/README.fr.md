@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Directives architecturales pour choisir un modèle d'embedding selon la dimensionnalité vectorielle, le support multilingue et les contraintes de stockage.
+Directives architecturales pour choisir un modèle d'embedding selon la dimensionnalité vectorielle, le support multilingue et les contraintes de stockage. À utiliser pour choisir ou changer un modèle d'embedding.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Directives architecturales pour choisir un modèle d'embedding selon la dimensio
 ---
 
 ## Description
-Directives architecturales pour choisir un modèle d'embedding selon la dimensionnalité vectorielle, le support multilingue et les contraintes de stockage.
+Directives architecturales pour choisir un modèle d'embedding selon la dimensionnalité vectorielle, le support multilingue et les contraintes de stockage. À utiliser pour choisir ou changer un modèle d'embedding.
 
 ## Domaine & Metadata
 - **Domaine :** `07-vector-databases-and-embeddings`

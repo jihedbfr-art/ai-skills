@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pattern architectural pour surveiller les agents IA avec OpenTelemetry : suivi de l'usage des tokens, du Time-To-First-Token (TTFT) et des spans de raisonnement des agents.
+Pattern architectural pour surveiller les agents IA avec OpenTelemetry : suivi de l'usage des tokens, du Time-To-First-Token (TTFT) et des spans de raisonnement des agents. À utiliser pour instrumenter un agent en production.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pattern architectural pour surveiller les agents IA avec OpenTelemetry : suivi d
 ---
 
 ## Description
-Pattern architectural pour surveiller les agents IA avec OpenTelemetry : suivi de l'usage des tokens, du Time-To-First-Token (TTFT) et des spans de raisonnement des agents.
+Pattern architectural pour surveiller les agents IA avec OpenTelemetry : suivi de l'usage des tokens, du Time-To-First-Token (TTFT) et des spans de raisonnement des agents. À utiliser pour instrumenter un agent en production.
 
 ## Domaine & Metadata
 - **Domaine :** `09-evaluations-and-observability`

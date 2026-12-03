@@ -3,7 +3,7 @@
 
 <div align="center">
 
-The OWASP Top 10 risks for LLM applications, what each one looks like in a real deployment, and the guardrail that actually mitigates it.
+The OWASP Top 10 risks for LLM applications, what each one looks like in a real deployment, and the guardrail that actually mitigates it. Use when reviewing the security of an LLM app.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ The OWASP Top 10 risks for LLM applications, what each one looks like in a real 
 ---
 
 ## Description
-The OWASP Top 10 risks for LLM applications, what each one looks like in a real deployment, and the guardrail that actually mitigates it.
+The OWASP Top 10 risks for LLM applications, what each one looks like in a real deployment, and the guardrail that actually mitigates it. Use when reviewing the security of an LLM app.
 
 ## Domain & Metadata
 - **Domain:** `08-ai-security-and-guardrails`

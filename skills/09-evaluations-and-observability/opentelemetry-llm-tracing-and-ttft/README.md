@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural pattern for monitoring AI agents using OpenTelemetry to track token usage, Time-To-First-Token (TTFT), and agent reasoning spans.
+Architectural pattern for monitoring AI agents using OpenTelemetry to track token usage, Time-To-First-Token (TTFT), and agent reasoning spans. Use when instrumenting an agent in production.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural pattern for monitoring AI agents using OpenTelemetry to track toke
 ---
 
 ## Description
-Architectural pattern for monitoring AI agents using OpenTelemetry to track token usage, Time-To-First-Token (TTFT), and agent reasoning spans.
+Architectural pattern for monitoring AI agents using OpenTelemetry to track token usage, Time-To-First-Token (TTFT), and agent reasoning spans. Use when instrumenting an agent in production.
 
 ## Domain & Metadata
 - **Domain:** `09-evaluations-and-observability`

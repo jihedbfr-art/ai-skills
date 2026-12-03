@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural pattern for registering Java methods as AI tools using Spring AI's @Bean and @Description annotations.
+Architectural pattern for registering Java methods as AI tools using Spring AI's @Bean and @Description annotations. Use when exposing Java methods to a model.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural pattern for registering Java methods as AI tools using Spring AI's
 ---
 
 ## Description
-Architectural pattern for registering Java methods as AI tools using Spring AI's @Bean and @Description annotations.
+Architectural pattern for registering Java methods as AI tools using Spring AI's @Bean and @Description annotations. Use when exposing Java methods to a model.
 
 ## Domain & Metadata
 - **Domain:** `06-spring-ai-integration`

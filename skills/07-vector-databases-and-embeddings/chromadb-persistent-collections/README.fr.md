@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Faire tourner ChromaDB avec un stockage qui survit au redémarrage, choisir la métrique de distance en connaissance de cause, et savoir à quel moment un store embarqué cesse d'être la bonne réponse.
+Faire tourner ChromaDB avec un stockage qui survit au redémarrage, choisir la métrique de distance en connaissance de cause, et savoir à quel moment un store embarqué cesse d'être la bonne réponse. À utiliser pour installer ChromaDB au-delà d'un notebook.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Faire tourner ChromaDB avec un stockage qui survit au redémarrage, choisir la m
 ---
 
 ## Description
-Faire tourner ChromaDB avec un stockage qui survit au redémarrage, choisir la métrique de distance en connaissance de cause, et savoir à quel moment un store embarqué cesse d'être la bonne réponse.
+Faire tourner ChromaDB avec un stockage qui survit au redémarrage, choisir la métrique de distance en connaissance de cause, et savoir à quel moment un store embarqué cesse d'être la bonne réponse. À utiliser pour installer ChromaDB au-delà d'un notebook.
 
 ## Domaine & Metadata
 - **Domaine :** `07-vector-databases-and-embeddings`

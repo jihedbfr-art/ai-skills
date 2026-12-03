@@ -28,6 +28,15 @@ Each skill here is written for someone who already knows what an LLM is and need
 
 **As a human.** Open the `SKILL.md` for the domain you need, read the architectural context, and check the pinned library versions before applying it — an LLM API surface moves fast enough that untagged advice ages badly.
 
+**With the `skills` CLI** (needs Node.js). The first command shows what is in the repo, the second installs one skill into your project:
+
+```bash
+npx skills add jihedbfr-art/ai-skills --list
+npx skills add jihedbfr-art/ai-skills --skill hybrid-search-bm25-vector-pgvector
+```
+
+Swap `hybrid-search-bm25-vector-pgvector` for any name from the list. The CLI asks which assistant to install it for.
+
 **As an agent skill.** Each skill directory follows the `SKILL.md` convention supported by several agentic coding assistants: YAML frontmatter (`name`, `description`, `audience`, `requires`) followed by the instructions in the body. Copy the ones you need into your assistant's skills directory:
 
 ```bash

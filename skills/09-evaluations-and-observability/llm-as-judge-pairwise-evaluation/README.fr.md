@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Utiliser un LLM pour comparer deux sorties candidates (A/B) selon une grille plutôt que de les noter isolément, afin de réduire la variance du jugement.
+Utiliser un LLM pour comparer deux sorties candidates (A/B) selon une grille plutôt que de les noter isolément, afin de réduire la variance du jugement. À utiliser pour départager deux prompts ou deux modèles.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Utiliser un LLM pour comparer deux sorties candidates (A/B) selon une grille plu
 ---
 
 ## Description
-Utiliser un LLM pour comparer deux sorties candidates (A/B) selon une grille plutôt que de les noter isolément, afin de réduire la variance du jugement.
+Utiliser un LLM pour comparer deux sorties candidates (A/B) selon une grille plutôt que de les noter isolément, afin de réduire la variance du jugement. À utiliser pour départager deux prompts ou deux modèles.
 
 ## Domaine & Metadata
 - **Domaine :** `09-evaluations-and-observability`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Brancher Anthropic Claude dans une application Spring Boot via Spring AI, avec le tool calling et le modèle de coût qui décide du contexte que l'on peut se permettre.
+Brancher Anthropic Claude dans une application Spring Boot via Spring AI, avec le tool calling et le modèle de coût qui décide du contexte que l'on peut se permettre. À utiliser pour appeler Claude depuis Spring Boot.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Brancher Anthropic Claude dans une application Spring Boot via Spring AI, avec l
 ---
 
 ## Description
-Brancher Anthropic Claude dans une application Spring Boot via Spring AI, avec le tool calling et le modèle de coût qui décide du contexte que l'on peut se permettre.
+Brancher Anthropic Claude dans une application Spring Boot via Spring AI, avec le tool calling et le modèle de coût qui décide du contexte que l'on peut se permettre. À utiliser pour appeler Claude depuis Spring Boot.
 
 ## Domaine & Metadata
 - **Domaine :** `06-spring-ai-integration`

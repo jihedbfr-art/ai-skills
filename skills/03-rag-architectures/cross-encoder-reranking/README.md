@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Adding a second-stage cross-encoder pass after vector/hybrid retrieval to re-score candidates jointly with the query, correcting for the recall-over-precision bias of embedding search.
+Adding a second-stage cross-encoder pass after vector/hybrid retrieval to re-score candidates jointly with the query, correcting for the recall-over-precision bias of embedding search. Use when retrieval finds the passage but ranks it too low.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Adding a second-stage cross-encoder pass after vector/hybrid retrieval to re-sco
 ---
 
 ## Description
-Adding a second-stage cross-encoder pass after vector/hybrid retrieval to re-score candidates jointly with the query, correcting for the recall-over-precision bias of embedding search.
+Adding a second-stage cross-encoder pass after vector/hybrid retrieval to re-score candidates jointly with the query, correcting for the recall-over-precision bias of embedding search. Use when retrieval finds the passage but ranks it too low.
 
 ## Domain & Metadata
 - **Domain:** `03-rag-architectures`

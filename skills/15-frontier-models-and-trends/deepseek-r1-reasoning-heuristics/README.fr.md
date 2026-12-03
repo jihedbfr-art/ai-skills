@@ -3,7 +3,7 @@
 
 <div align="center">
 
-R1 a été entraîné par renforcement pour trouver son propre chemin de raisonnement, et c'est pourquoi les prompts système et les exemples few-shot le dégradent. Ce qu'il faut envoyer à la place, et ce que coûte l'auto-hébergement.
+R1 a été entraîné par renforcement pour trouver son propre chemin de raisonnement, et c'est pourquoi les prompts système et les exemples few-shot le dégradent. Ce qu'il faut envoyer à la place, et ce que coûte l'auto-hébergement. À utiliser pour prompter ou héberger DeepSeek R1.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ R1 a été entraîné par renforcement pour trouver son propre chemin de raisonn
 ---
 
 ## Description
-R1 a été entraîné par renforcement pour trouver son propre chemin de raisonnement, et c'est pourquoi les prompts système et les exemples few-shot le dégradent. Ce qu'il faut envoyer à la place, et ce que coûte l'auto-hébergement.
+R1 a été entraîné par renforcement pour trouver son propre chemin de raisonnement, et c'est pourquoi les prompts système et les exemples few-shot le dégradent. Ce qu'il faut envoyer à la place, et ce que coûte l'auto-hébergement. À utiliser pour prompter ou héberger DeepSeek R1.
 
 ## Domaine & Metadata
 - **Domaine :** `15-frontier-models-and-trends`

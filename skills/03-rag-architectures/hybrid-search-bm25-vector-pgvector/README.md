@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Design pattern for hybrid retrieval combining sparse keyword search (BM25/TSVector) and dense vector search with RRF scoring in PostgreSQL/PGVector.
+Design pattern for hybrid retrieval combining sparse keyword search (BM25/TSVector) and dense vector search with RRF scoring in PostgreSQL/PGVector. Use when vector search misses exact terms or identifiers.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Design pattern for hybrid retrieval combining sparse keyword search (BM25/TSVect
 ---
 
 ## Description
-Design pattern for hybrid retrieval combining sparse keyword search (BM25/TSVector) and dense vector search with RRF scoring in PostgreSQL/PGVector.
+Design pattern for hybrid retrieval combining sparse keyword search (BM25/TSVector) and dense vector search with RRF scoring in PostgreSQL/PGVector. Use when vector search misses exact terms or identifiers.
 
 ## Domain & Metadata
 - **Domain:** `03-rag-architectures`

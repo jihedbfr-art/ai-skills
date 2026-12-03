@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Building agents on the Gemini Agents API with Google Search grounding, and the per-query cost that grounding adds on top of tokens.
+Building agents on the Gemini Agents API with Google Search grounding, and the per-query cost that grounding adds on top of tokens. Use when a Gemini agent needs live web results.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Building agents on the Gemini Agents API with Google Search grounding, and the p
 ---
 
 ## Description
-Building agents on the Gemini Agents API with Google Search grounding, and the per-query cost that grounding adds on top of tokens.
+Building agents on the Gemini Agents API with Google Search grounding, and the per-query cost that grounding adds on top of tokens. Use when a Gemini agent needs live web results.
 
 ## Domain & Metadata
 - **Domain:** `04-agentic-workflows`

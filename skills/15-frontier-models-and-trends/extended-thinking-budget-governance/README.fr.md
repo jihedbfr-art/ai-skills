@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Les tokens de raisonnement sont facturés et non bornés par défaut. Voici le pattern de middleware qui attribue un budget de réflexion par classe de requête, au lieu de payer une profondeur que personne n'a demandée.
+Les tokens de raisonnement sont facturés et non bornés par défaut. Voici le pattern de middleware qui attribue un budget de réflexion par classe de requête, au lieu de payer une profondeur que personne n'a demandée. À utiliser quand les tokens de raisonnement gonflent la facture.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Les tokens de raisonnement sont facturés et non bornés par défaut. Voici le p
 ---
 
 ## Description
-Les tokens de raisonnement sont facturés et non bornés par défaut. Voici le pattern de middleware qui attribue un budget de réflexion par classe de requête, au lieu de payer une profondeur que personne n'a demandée.
+Les tokens de raisonnement sont facturés et non bornés par défaut. Voici le pattern de middleware qui attribue un budget de réflexion par classe de requête, au lieu de payer une profondeur que personne n'a demandée. À utiliser quand les tokens de raisonnement gonflent la facture.
 
 ## Domaine & Metadata
 - **Domaine :** `15-frontier-models-and-trends`

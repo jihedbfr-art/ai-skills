@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Extraire un graphe entités-relations d'un corpus à l'indexation puis l'interroger en complément de la recherche vectorielle pour répondre à des questions multi-sauts que la recherche vectorielle seule ne résout pas.
+Extraire un graphe entités-relations d'un corpus à l'indexation puis l'interroger en complément de la recherche vectorielle pour répondre à des questions multi-sauts que la recherche vectorielle seule ne résout pas. À utiliser quand la réponse relie des faits de plusieurs documents.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Extraire un graphe entités-relations d'un corpus à l'indexation puis l'interro
 ---
 
 ## Description
-Extraire un graphe entités-relations d'un corpus à l'indexation puis l'interroger en complément de la recherche vectorielle pour répondre à des questions multi-sauts que la recherche vectorielle seule ne résout pas.
+Extraire un graphe entités-relations d'un corpus à l'indexation puis l'interroger en complément de la recherche vectorielle pour répondre à des questions multi-sauts que la recherche vectorielle seule ne résout pas. À utiliser quand la réponse relie des faits de plusieurs documents.
 
 ## Domaine & Metadata
 - **Domaine :** `03-rag-architectures`

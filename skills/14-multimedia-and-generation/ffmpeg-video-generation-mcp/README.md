@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural pattern for building an MCP server that delegates multimedia tasks to FFmpeg for programmatic video and audio generation.
+Architectural pattern for building an MCP server that delegates multimedia tasks to FFmpeg for programmatic video and audio generation. Use when an agent needs to produce video or audio.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural pattern for building an MCP server that delegates multimedia tasks
 ---
 
 ## Description
-Architectural pattern for building an MCP server that delegates multimedia tasks to FFmpeg for programmatic video and audio generation.
+Architectural pattern for building an MCP server that delegates multimedia tasks to FFmpeg for programmatic video and audio generation. Use when an agent needs to produce video or audio.
 
 ## Domain & Metadata
 - **Domain:** `14-multimedia-and-generation`

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Architectural guidelines for selecting embedding models based on vector dimensionality, multilingual support, and storage constraints.
+Architectural guidelines for selecting embedding models based on vector dimensionality, multilingual support, and storage constraints. Use when picking or changing an embedding model.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Architectural guidelines for selecting embedding models based on vector dimensio
 ---
 
 ## Description
-Architectural guidelines for selecting embedding models based on vector dimensionality, multilingual support, and storage constraints.
+Architectural guidelines for selecting embedding models based on vector dimensionality, multilingual support, and storage constraints. Use when picking or changing an embedding model.
 
 ## Domain & Metadata
 - **Domain:** `07-vector-databases-and-embeddings`

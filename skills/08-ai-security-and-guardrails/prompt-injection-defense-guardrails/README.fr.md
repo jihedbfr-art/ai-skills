@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Patterns de sécurité pour atténuer les attaques par injection de prompt directes et indirectes, avec assainissement des entrées et garde-fous sur le schéma de sortie.
+Patterns de sécurité pour atténuer les attaques par injection de prompt directes et indirectes, avec assainissement des entrées et garde-fous sur le schéma de sortie. À utiliser quand un modèle lit du texte non fiable.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Patterns de sécurité pour atténuer les attaques par injection de prompt direc
 ---
 
 ## Description
-Patterns de sécurité pour atténuer les attaques par injection de prompt directes et indirectes, avec assainissement des entrées et garde-fous sur le schéma de sortie.
+Patterns de sécurité pour atténuer les attaques par injection de prompt directes et indirectes, avec assainissement des entrées et garde-fous sur le schéma de sortie. À utiliser quand un modèle lit du texte non fiable.
 
 ## Domaine & Metadata
 - **Domaine :** `08-ai-security-and-guardrails`

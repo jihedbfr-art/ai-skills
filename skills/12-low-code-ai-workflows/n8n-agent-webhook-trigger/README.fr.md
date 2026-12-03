@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pattern architectural pour construire des agents IA déclenchés par webhook dans n8n, avec mémoire dynamique et orchestration d'outils.
+Pattern architectural pour construire des agents IA déclenchés par webhook dans n8n, avec mémoire dynamique et orchestration d'outils. À utiliser quand un agent n8n doit démarrer sur un webhook.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pattern architectural pour construire des agents IA déclenchés par webhook dan
 ---
 
 ## Description
-Pattern architectural pour construire des agents IA déclenchés par webhook dans n8n, avec mémoire dynamique et orchestration d'outils.
+Pattern architectural pour construire des agents IA déclenchés par webhook dans n8n, avec mémoire dynamique et orchestration d'outils. À utiliser quand un agent n8n doit démarrer sur un webhook.
 
 ## Domaine & Metadata
 - **Domaine :** `12-low-code-ai-workflows`

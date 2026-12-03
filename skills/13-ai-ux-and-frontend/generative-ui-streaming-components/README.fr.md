@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Pattern architectural pour restituer côté client des composants d'interface générés par IA (Generative UI), en streamant du JSON structurel résolu en composants côté frontend.
+Pattern architectural pour restituer côté client des composants d'interface générés par IA (Generative UI), en streamant du JSON structurel résolu en composants côté frontend. À utiliser quand la sortie d'un modèle doit s'afficher en interface.
 
 <a href="./README.md">English version</a>
 
@@ -12,7 +12,7 @@ Pattern architectural pour restituer côté client des composants d'interface g�
 ---
 
 ## Description
-Pattern architectural pour restituer côté client des composants d'interface générés par IA (Generative UI), en streamant du JSON structurel résolu en composants côté frontend.
+Pattern architectural pour restituer côté client des composants d'interface générés par IA (Generative UI), en streamant du JSON structurel résolu en composants côté frontend. À utiliser quand la sortie d'un modèle doit s'afficher en interface.
 
 ## Domaine & Metadata
 - **Domaine :** `13-ai-ux-and-frontend`

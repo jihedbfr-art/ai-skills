@@ -3,7 +3,7 @@
 
 <div align="center">
 
-Instrumenting an LLM application with LangSmith traces, then turning a dataset of expected answers into a repeatable LLM-as-a-judge evaluation.
+Instrumenting an LLM application with LangSmith traces, then turning a dataset of expected answers into a repeatable LLM-as-a-judge evaluation. Use when you need traces or evals in LangSmith.
 
 <a href="./README.fr.md">Version française</a>
 
@@ -12,7 +12,7 @@ Instrumenting an LLM application with LangSmith traces, then turning a dataset o
 ---
 
 ## Description
-Instrumenting an LLM application with LangSmith traces, then turning a dataset of expected answers into a repeatable LLM-as-a-judge evaluation.
+Instrumenting an LLM application with LangSmith traces, then turning a dataset of expected answers into a repeatable LLM-as-a-judge evaluation. Use when you need traces or evals in LangSmith.
 
 ## Domain & Metadata
 - **Domain:** `09-evaluations-and-observability`
